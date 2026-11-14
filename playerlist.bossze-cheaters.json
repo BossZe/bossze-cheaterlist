@@ -433,6 +433,19 @@
 				"loser"
 			],
 			"steamid": "[U:1:1238316940]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "KLJ",
+				"time": 1792579765
+			},
+			"proof": [
+				"backtrack"
+			],
+			"steamid": "[U:1:1926582220]"
 		}
 	]
 }
