@@ -1,9 +1,6 @@
 this is my personal cheaters list for using tf2 bot detectors.
 
-if u got marked and want to remove :
-<br>no
-
-how to use my list and tf2bd?
+how to use tf2bd?
 <br>[here](https://github.com/surepy/tf2_bot_detector#installation)
 <br>after u installed, download list and put into "*tf2bd files*/cfg"
 
