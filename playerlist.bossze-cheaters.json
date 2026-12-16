@@ -31,9 +31,6 @@
 			"attributes": [
 				"cheater"
 			],
-			"last_seen": {
-				"time": 1780809964
-			},
 			"proof": [
 				"aimbot"
 			],
@@ -315,7 +312,7 @@
 			],
 			"last_seen": {
 				"player_name": "God of Huntsman: Ragnarok",
-			],
+			},
 			"steamid": "[U:1:646538825]"
 		}
 	]
