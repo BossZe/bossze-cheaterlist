@@ -5,3 +5,5 @@ how to use tf2bd?
 <br>after u installed, download list and put into "*tf2bd files*/cfg"
 
 and u are all set.
+
+<br>suspicious = you play with cheaters
