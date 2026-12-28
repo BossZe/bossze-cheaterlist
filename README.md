@@ -6,4 +6,6 @@ how to use tf2bd?
 
 and u are all set.
 
-<br>suspicious = you play with cheaters
+<br>suspicious = defending cheaters
+<br>dont ask why u got marked then u never play with cheats and its just a trolling or ragebaiting
+because u are like a loser who carrying with cheater without circumstances while i was having fun
