@@ -384,6 +384,26 @@
 				"time": 1797854428
 			},
 			"steamid": "[U:1:1720617962]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "norty french man",
+				"time": 1797875589
+			},
+			"steamid": "[U:1:1002708597]"
+		},
+		{
+			"attributes": [
+				"cheater"
+			],
+			"last_seen": {
+				"player_name": "Mr.Roblox",
+				"time": 1797875589
+			},
+			"steamid": "[U:1:1891884927]"
 		}
 	]
 }
